@@ -1,0 +1,7 @@
+UI/node_modules/ 
+UI/dist/ 
+API/bin/ 
+API/obj/ 
+API/.vs/ 
+*.user 
+*.user 
